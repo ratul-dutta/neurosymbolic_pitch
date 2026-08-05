@@ -8,7 +8,7 @@ Dissertation pitch at IIT(BHU), covering the Lean/ITP ecosystem, formal verifica
 
 | File                | Purpose                                                           |
 |---------------------|-------------------------------------------------------------------|
-| `PitchSlides.lean`  | The deck itself — all 41 slides, content + speaker notes          |
+| `PitchSlides.lean`  | The deck itself — all 40 slides, content + speaker notes          |
 | `Main.lean`         | entry point that calls `slidesMain`                               |
 | `lakefile.lean`     | build config, pulls in VersoSlides                                |
 | `lean-toolchain`    | pinned Lean version                                               |
